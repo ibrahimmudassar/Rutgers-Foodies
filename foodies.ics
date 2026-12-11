@@ -2,28 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-CATEGORIES:ThoughtfulLearning,Livingston,Cultural Performance,Educational Conference/Seminar/Workshop/Panel,Special Interest,Welcome Week
-DESCRIPTION:Attending our Study Abroad Fair is one of the best ways to learn about global education and funding opportunities. Held annually every fall semester\, this is the opportunity to speak directly with study abroad advisors\, faculty and program directors\, partner universities\, program providers\, AND student alumni. Any attending student can enter a raffle for application fee waivers and study abroad scholarships! Also\, enjoy free food\, games\, swag\, and more! To see what last year's fair was like\, check out this article and these photos.
-DTEND:20260916T180000Z
-LOCATION:Akihi Bubble Tea\, 84\, Joyce Kilmer Avenue\, Piscataway Township\, Middlesex County\, New Jersey\, 08854\, United States
-ORGANIZER;CN=Rutgers Global (Department at Rutgers University):mailto:Rutgers Global (Department at Rutgers University)
-DTSTART:20260916T150000Z
-SUMMARY:STUDY ABROAD FAIR
-UID:26bbc7ba-741b-46ca-b7a9-eb1beeaaa21e@26bb.org
-URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12739910
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Arts,College Ave,Art Exhibition,Special Interest,Wellness Event,Social Event,Art Creation
-DESCRIPTION:Let’s Talk With Art Take a break\, get creative\, and connect.   Let’s Talk With Art is a relaxed\, welcoming space for students to explore thoughts\, feelings\, and experiences through creativity. No artistic experience is needed. Come as you are and use whatever form of expression feels right for you\, including drawing\, painting\, writing\, collage\, or simply experimenting with something new.   CAPS counselors will be creating alongside you\, painting\, drawing\, and participating in the space with students. They are also available if you want to check in\, talk something through\, ask a question\, or have a more personal conversation during the event.   Each session includes optional creative prompts\, space for reflection\, and opportunities for conversation and connection. You are also welcome to create independently and participate at your own comfort level.   Art can give us another way to express what may be hard to put into words\, slow down\, and check in with ourselves.   Fall 2026 Dates:October 1October 15November 5November 19December 3 Join us for one session or come back throughout the semester.
-DTEND:20261001T200000Z
-LOCATION:Archibald S. Alexander Library\, 169\, College Avenue\, New Brunswick\, Middlesex County\, New Jersey\, 08901\, United States
-ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
-DTSTART:20261001T180000Z
-SUMMARY:Let’s Talk With Art
-UID:6bde4929-6ae9-4244-ac4b-a343fee2f435@6bde.org
-URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656602
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:Arts,Art Exhibition,Special Interest,Wellness Event,Social Event,Art Creation
 DESCRIPTION:Let’s Talk With Art Take a break\, get creative\, and connect.   Let’s Talk With Art is a relaxed\, welcoming space for students to explore thoughts\, feelings\, and experiences through creativity. No artistic experience is needed. Come as you are and use whatever form of expression feels right for you\, including drawing\, painting\, writing\, collage\, or simply experimenting with something new.   CAPS counselors will be creating alongside you\, painting\, drawing\, and participating in the space with students. They are also available if you want to check in\, talk something through\, ask a question\, or have a more personal conversation during the event.   Each session includes optional creative prompts\, space for reflection\, and opportunities for conversation and connection. You are also welcome to create independently and participate at your own comfort level.   Art can give us another way to express what may be hard to put into words\, slow down\, and check in with ourselves.   Fall 2026 Dates:October 1October 15November 5November 19December 3 Join us for one session or come back throughout the semester.
 DTEND:20261203T210000Z
@@ -31,8 +9,30 @@ LOCATION:The Hatchery in Alexander Library
 ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
 DTSTART:20261203T190000Z
 SUMMARY:Let’s Talk With Art
-UID:087db480-0cfe-4f67-9a70-55fd8bb147d5@087d.org
+UID:e4e2b7aa-49ea-4fc4-a999-50126f1751a4@e4e2.org
 URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656606
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Social,Busch
+DESCRIPTION:Join us in celebrating our first-year students as they complete their 1st exam! Come grab free pizza on Monday\, September 21st\, from 12:45 - 2 pm in the RWJMS Research Tower\, Dean’s Conference Room\, Room 123\, 675 Hoes Lane West\, Piscataway
+DTEND:20260921T180000Z
+LOCATION:Bevier Road\, Society Hill\, Piscataway Township\, Middlesex County\, New Jersey\, 08855\, United States
+ORGANIZER;CN=Molecular Biosciences (Graduate Student Organization):mailto:Molecular Biosciences (Graduate Student Organization)
+DTSTART:20260921T164500Z
+SUMMARY:First Exam Pizza Party
+UID:d2419c34-ccad-4765-81f1-84747975187b@d241.org
+URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12706681
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ThoughtfulLearning,Livingston,Cultural Performance,Educational Conference/Seminar/Workshop/Panel,Special Interest,Welcome Week
+DESCRIPTION:Attending our Study Abroad Fair is one of the best ways to learn about global education and funding opportunities. Held annually every fall semester\, this is the opportunity to speak directly with study abroad advisors\, faculty and program directors\, partner universities\, program providers\, AND student alumni. Any attending student can enter a raffle for application fee waivers and study abroad scholarships! Also\, enjoy free food\, games\, swag\, and more! To see what last year's fair was like\, check out this article and these photos.
+DTEND:20260916T180000Z
+LOCATION:Akihi Bubble Tea\, 84\, Joyce Kilmer Avenue\, Piscataway Township\, Middlesex County\, New Jersey\, 08854\, United States
+ORGANIZER;CN=Rutgers Global (Department at Rutgers University):mailto:Rutgers Global (Department at Rutgers University)
+DTSTART:20260916T150000Z
+SUMMARY:STUDY ABROAD FAIR
+UID:8d69adda-4e1d-4ea6-bb93-7e64aa622de2@8d69.org
+URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12739910
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ThoughtfulLearning,Livingston,Educational Conference/Seminar/Workshop/Panel
@@ -42,8 +42,30 @@ LOCATION:Livingston Dining Commons\, 85\, Avenue E\, Piscataway Township\, Middl
 ORGANIZER;CN=Tyler Clementi Center for Diversity Education and Bias Prevention - TCC (University Department):mailto:Tyler Clementi Center for Diversity Education and Bias Prevention - TCC (University Department)
 DTSTART:20261015T160000Z
 SUMMARY:Community Conversation
-UID:fdfd80bb-886d-4888-85b8-4d217e772894@fdfd.org
+UID:0de0e9a3-a503-4f37-99c1-17376ad07f2f@0de0.org
 URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12624975
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Arts,College Ave,Art Exhibition,Special Interest,Wellness Event,Social Event,Art Creation
+DESCRIPTION:Let’s Talk With Art Take a break\, get creative\, and connect.   Let’s Talk With Art is a relaxed\, welcoming space for students to explore thoughts\, feelings\, and experiences through creativity. No artistic experience is needed. Come as you are and use whatever form of expression feels right for you\, including drawing\, painting\, writing\, collage\, or simply experimenting with something new.   CAPS counselors will be creating alongside you\, painting\, drawing\, and participating in the space with students. They are also available if you want to check in\, talk something through\, ask a question\, or have a more personal conversation during the event.   Each session includes optional creative prompts\, space for reflection\, and opportunities for conversation and connection. You are also welcome to create independently and participate at your own comfort level.   Art can give us another way to express what may be hard to put into words\, slow down\, and check in with ourselves.   Fall 2026 Dates:October 1October 15November 5November 19December 3 Join us for one session or come back throughout the semester.
+DTEND:20261001T200000Z
+LOCATION:Archibald S. Alexander Library\, 169\, College Avenue\, New Brunswick\, Middlesex County\, New Jersey\, 08901\, United States
+ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
+DTSTART:20261001T180000Z
+SUMMARY:Let’s Talk With Art
+UID:01ec8614-1c4f-4cc0-9a0c-57c24495b5d1@01ec.org
+URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656602
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ThoughtfulLearning,Cook / Douglass,Educational Conference/Seminar/Workshop/Panel
+DESCRIPTION:As a follow-up to his Constitution Day conversation\, students are invited to engage in a discussion with Constitutional Scholar and Yale Professor Akhil Amar. The discussion will be facilitated by Talking Across Diggerenece Student Leaders.   Breakfast will be provided to registered students.  Open to all current students.  click here to register 
+DTEND:20260916T134500Z
+LOCATION:Rutgers Disc Golf Course\, Lipman Drive\, Feaster Park\, New Brunswick\, Middlesex County\, New Jersey\, 08901\, United States
+ORGANIZER;CN=The Rutgers Democracy Lab at the Eagleton Institute of Politics:mailto:The Rutgers Democracy Lab at the Eagleton Institute of Politics
+DTSTART:20260916T123000Z
+SUMMARY:Continuing the Conversation: a Student Discussion with Professor Akhil Amar
+UID:3d9af7be-d31f-4ede-a81f-f2bca9ed782a@3d9a.org
+URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12607420
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Arts,Art Exhibition,Special Interest,Wellness Event,Social Event,Art Creation
@@ -53,7 +75,7 @@ LOCATION:The Hatchery in Alexander Library
 ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
 DTSTART:20261105T190000Z
 SUMMARY:Let’s Talk With Art
-UID:e4057066-622c-487c-ab53-735b50abf2db@e405.org
+UID:3c3cd8cf-53a1-484f-982b-0d1b6cbd17b7@3c3c.org
 URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656604
 END:VEVENT
 BEGIN:VEVENT
@@ -64,30 +86,8 @@ LOCATION:The Hatchery in Alexander Library
 ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
 DTSTART:20261015T180000Z
 SUMMARY:Let’s Talk With Art
-UID:96d32817-477b-4007-96fb-93c5dd3d527d@96d3.org
+UID:047248f8-6eab-4f7d-a822-b003bada184e@0472.org
 URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656603
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Social,Busch
-DESCRIPTION:Join us in celebrating our first-year students as they complete their 1st exam! Come grab free pizza on Monday\, September 21st\, from 12:45 - 2 pm in the RWJMS Research Tower\, Dean’s Conference Room\, Room 123\, 675 Hoes Lane West\, Piscataway
-DTEND:20260921T180000Z
-LOCATION:Bevier Road\, Society Hill\, Piscataway Township\, Middlesex County\, New Jersey\, 08855\, United States
-ORGANIZER;CN=Molecular Biosciences (Graduate Student Organization):mailto:Molecular Biosciences (Graduate Student Organization)
-DTSTART:20260921T164500Z
-SUMMARY:First Exam Pizza Party
-UID:adb0447c-db98-494b-b023-0fc6cbe56035@adb0.org
-URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12706681
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Social,Livingston,Special Interest
-DESCRIPTION:Wondering about accommodations? Know how to implement accommodations? Just want to visit with friends over coffee and donuts? The Office of Disability Services (ODS) is hosting an open house for undergraduate and graduate students with disabilities and disability allies. Food and beverages while supplies last.   Please register in advance.   Questions or accommodation requests specific to this event? Please email dsoffice@echo.rutgers.edu\, call 848-202-3111\, or visit ODS in Lucy Stone Hall\, Suite A145\, Livingston Campus.
-DTEND:20260918T150000Z
-LOCATION:Lucy Stone Hall\, 54\, Joyce Kilmer Avenue\, Piscataway Township\, Middlesex County\, New Jersey\, 08854\, United States
-ORGANIZER;CN=Office of Disability Services (University Department):mailto:Office of Disability Services (University Department)
-DTSTART:20260918T140000Z
-SUMMARY:Donuts and Drop In! ODS & Friends
-UID:a7f8ab54-250a-4072-ab86-80e3e6f2dfe3@a7f8.org
-URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12551974
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Arts,Art Exhibition,Special Interest,Wellness Event,Social Event,Art Creation
@@ -97,18 +97,18 @@ LOCATION:The Hatchery in Alexander Library
 ORGANIZER;CN=Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department):mailto:Counseling\, Alcohol and Other Drug Assistance Program & Psychiatric Services (University Department)
 DTSTART:20261119T190000Z
 SUMMARY:Let’s Talk With Art
-UID:ef5257e0-7e34-426f-b569-90fb4a6ce283@ef52.org
+UID:71c95c96-ae7e-4523-82ed-cc3012ab5f4f@71c9.org
 URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12656605
 END:VEVENT
 BEGIN:VEVENT
-CATEGORIES:ThoughtfulLearning,Cook / Douglass,Educational Conference/Seminar/Workshop/Panel
-DESCRIPTION:As a follow-up to his Constitution Day conversation\, students are invited to engage in a discussion with Constitutional Scholar and Yale Professor Akhil Amar. The discussion will be facilitated by Talking Across Diggerenece Student Leaders.   Breakfast will be provided to registered students.  Open to all current students.  click here to register 
-DTEND:20260916T134500Z
-LOCATION:Rutgers Disc Golf Course\, Lipman Drive\, Feaster Park\, New Brunswick\, Middlesex County\, New Jersey\, 08901\, United States
-ORGANIZER;CN=The Rutgers Democracy Lab at the Eagleton Institute of Politics:mailto:The Rutgers Democracy Lab at the Eagleton Institute of Politics
-DTSTART:20260916T123000Z
-SUMMARY:Continuing the Conversation: a Student Discussion with Professor Akhil Amar
-UID:07520194-9c9b-43bf-b86c-273652477da0@0752.org
-URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12607420
+CATEGORIES:Social,Livingston,Special Interest
+DESCRIPTION:Wondering about accommodations? Know how to implement accommodations? Just want to visit with friends over coffee and donuts? The Office of Disability Services (ODS) is hosting an open house for undergraduate and graduate students with disabilities and disability allies. Food and beverages while supplies last.   Please register in advance.   Questions or accommodation requests specific to this event? Please email dsoffice@echo.rutgers.edu\, call 848-202-3111\, or visit ODS in Lucy Stone Hall\, Suite A145\, Livingston Campus.
+DTEND:20260918T150000Z
+LOCATION:Lucy Stone Hall\, 54\, Joyce Kilmer Avenue\, Piscataway Township\, Middlesex County\, New Jersey\, 08854\, United States
+ORGANIZER;CN=Office of Disability Services (University Department):mailto:Office of Disability Services (University Department)
+DTSTART:20260918T140000Z
+SUMMARY:Donuts and Drop In! ODS & Friends
+UID:e4b92f2a-9c5b-47c9-8c8d-aebc2fb4d601@e4b9.org
+URL:https://rutgers.campuslabs.com/engage/account/login?returnUrl=/engage/event/12551974
 END:VEVENT
 END:VCALENDAR
